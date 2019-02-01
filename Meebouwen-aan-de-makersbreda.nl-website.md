@@ -1,5 +1,3 @@
-# Meebouwen aan de [makersbreda.nl](https://makersbreda.nl)/[makersbreda.github.io](https://makersbreda.github.io) website.
-
 Deze website is voor en door de community van de makers van Breda. Iedereen kan zelf zijn of haar projecten op GitHub zetten. Op deze paginas staat beschreven hoe je dit voor elkaar kan krijgen.
 
 > Kom je er zelf niet uit, of ben je nog helemaal niet bekend met GitHub, of Git in het algemeen, vraag even rond en er zijn vast mensen zijn die je hier graag mee willen helpen.
